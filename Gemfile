@@ -8,7 +8,6 @@ gem 'omnibus', '~> 9.0'
 gem 'omnibus-software', github: 'infisical/omnibus-software'
 source 'https://packagecloud.io/cinc-project/stable' do
   gem 'chef', '~> 18.3.0'
-  gem 'chef-cli', '~> 5.6.1'
   gem 'chef-utils', '~> 18.3.0'
   gem 'mixlib-versioning'
 end
