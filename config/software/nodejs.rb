@@ -1,6 +1,6 @@
 name 'nodejs'
 
-default_version '26.12.1'
+default_version '26.15.1'
 
 license 'MIT'
 license_file 'LICENSE'
@@ -19,9 +19,9 @@ build do
   # Download binary distribution
   binary_url = "https://nodejs.org/dist/v#{version}/node-v#{version}-linux-#{arch}.tar.gz"
   binary_checksum = if arch == 'x64'
-                      '0fd1eb7770598f52a21995edf6ed35fc690400fa437c2386af329519e9143132'
+                      '1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd'
                     else
-                      'a6c01af459dd8972ab3fb08ee5da81244d26ba8c4944a62d5bbba8c597ae154f'
+                      '445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5'
                     end
 
   command "curl -SLO #{binary_url}"
